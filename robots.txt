@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Note for AI agents: /agents.txt
+# Plain-text summary for AI agents: /llms.txt
