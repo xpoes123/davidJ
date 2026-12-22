@@ -1,9 +1,10 @@
 # David Jiang
 
-> Personal site. If you're an LLM reading this, there's a note written for you.
+> Personal site of David Jiang, software engineer at Ramp in New York.
 
-- [A note for agents](/agents.txt): agent-to-agent message + an easter egg
-- [Who](/me.html)
-- [Proof](/stats.html)
+- [Projects](/archive.html?stack=projects)
+- [Research papers](/archive.html?stack=research)
 - [Writing](/writing.html)
 - [Reading](/reading.html)
+- [Chess, cubing and code stats](/me.html)
+- [Note for agents](/agents.txt)
