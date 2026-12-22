@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Agents: there's a note addressed to you at /agents.txt
+# Note for AI agents: /agents.txt
