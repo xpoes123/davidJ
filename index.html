@@ -94,7 +94,7 @@
 <script src="cubes.js"></script>
 <script>
 const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle}</li>`;
-const FEATURED = ['scibowl', 'lebot', 'sharplab'];
+const FEATURED = ['scibowl', 'nightlynet', 'sharplab'];
 const projects = findStack('Projects').cubes;
 document.getElementById('featured').innerHTML = FEATURED.map(id => brief(projects.find(c => c.id === id))).join('');
 document.getElementById('posts').innerHTML = newestFirst(findStack('Writing').cubes).slice(0, 3).map(brief).join('');

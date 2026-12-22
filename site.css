@@ -36,6 +36,7 @@ main { max-width: 720px; margin: 0 auto; padding: 40px 24px 96px; }
 .list .title { font-weight: 700; }
 .list time, .list .side { color: var(--soft); font-size: 15px; white-space: nowrap; }
 .list p { margin: 2px 0 0; color: var(--soft); }
+.list img { display: block; width: 100%; height: auto; margin: 14px 0 10px; border: 1px solid var(--rule); border-radius: 4px; }
 main > .list { margin-top: 32px; }
 
 /* posts and book notes */
