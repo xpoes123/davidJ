@@ -1,5 +1,5 @@
 ## Now
-- Homepage refresh (branch `homepage-refresh`): plain copy, shared `site.css`/`site.js`, cubes beside a text intro.
+- Live since 2026-12-22: new homepage, project screenshots (`tools/shots.py`), LaTeX in posts, NSBA Markets post.
 
 ## Next
 1. Case study pages for SciBowl.Live, LeBot and SharpLab.

@@ -64,6 +64,7 @@ window.STACKS = [
     archiveHref: 'writing.html',
     sub: 'Blog posts, newest first.',
     cubes: [
+      { id: 'nsba-markets', title: 'I built a prediction market for Science Bowl', subtitle: 'and who made money', href: 'post.html?slug=nsba-markets', date: '2026-12' },
       { id: 'albums',     title: 'Top 5 Albums',  subtitle: 'and the moments behind them',                 href: 'post.html?slug=albums',     date: '2025-12' },
       { id: 'graduating', title: 'Graduating',     subtitle: "why I didn't do a math PhD",     href: 'post.html?slug=graduating', date: '2025-05' }
     ]
