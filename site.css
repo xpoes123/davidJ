@@ -1,0 +1,72 @@
+/* Shared by every public page. Colour comes from the cubes; everything else stays neutral. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #16181b);
+  --fg: light-dark(#16181b, #eceef0);
+  --soft: light-dark(#565c64, #a5acb5);
+  --rule: light-dark(#dcdfe3, #33383e);
+  --link: light-dark(#0045ad, #86b2ff);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 400 17px/1.55 'Schibsted Grotesk', system-ui, sans-serif;
+}
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: 40px; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 48px 0 12px; }
+h3 { font-size: 18px; margin: 32px 0 8px; }
+p { margin: 0 0 16px; }
+
+.nav { display: flex; flex-wrap: wrap; gap: 4px 22px; max-width: 720px; margin: 0 auto; padding: 24px; }
+.nav a { color: var(--soft); text-decoration: none; padding: 4px 0; }
+.nav a:hover, .nav a[aria-current] { color: var(--fg); text-decoration: underline; }
+.nav a:first-child { color: var(--fg); font-weight: 700; margin-right: auto; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 24px 96px; }
+.soft { color: var(--soft); }
+
+/* lists of projects, posts, books */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { padding: 16px 0; border-top: 1px solid var(--rule); }
+.list .row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+.list .title { font-weight: 700; }
+.list time, .list .side { color: var(--soft); font-size: 15px; white-space: nowrap; }
+.list p { margin: 2px 0 0; color: var(--soft); }
+main > .list { margin-top: 32px; }
+
+/* posts and book notes */
+.prose { font-size: 18px; line-height: 1.7; }
+.prose p, .prose ul, .prose ol { margin: 0 0 22px; }
+.prose img { max-width: 100%; }
+.prose blockquote { margin: 28px 0; padding-left: 20px; border-left: 4px solid var(--rule); color: var(--soft); }
+.prose hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+.prose pre { overflow-x: auto; padding: 16px; border: 1px solid var(--rule); }
+.prose code { font-size: 0.9em; }
+.prose table { border-collapse: collapse; width: 100%; }
+.prose th, .prose td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); }
+
+/* stats */
+.stats { width: 100%; border-collapse: collapse; }
+.stats th, .stats td { padding: 9px 0; border-top: 1px solid var(--rule); text-align: right; font-weight: 400; }
+.stats th:first-child, .stats td:first-child { text-align: left; }
+.stats th { color: var(--soft); font-size: 15px; border-top: 0; }
+
+/* forms */
+form { display: grid; gap: 16px; max-width: 460px; }
+label.field { display: grid; gap: 4px; }
+[hidden] { display: none !important; }
+input, select, textarea, button { font: inherit; }
+input:not([type=radio]), select, textarea {
+  width: 100%; color: var(--fg); background: var(--bg); border: 1px solid var(--soft); border-radius: 4px; padding: 9px 11px;
+}
+button { justify-self: start; background: var(--fg); color: var(--bg); border: 0; border-radius: 4px; padding: 10px 18px; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+.subscribe { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.subscribe h2 { margin-top: 0; }
+.subscribe form { grid-template-columns: 1fr auto; gap: 8px; }
+
+@media (max-width: 600px) { .nav a:first-child { width: 100%; } h1 { font-size: 32px; } main { padding-top: 16px; } .list .row { gap: 12px; } }

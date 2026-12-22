@@ -4,7 +4,7 @@
 //   - new column: add a new stack object (must keep plane partition rules: heights weakly decreasing in both i and j)
 window.STACKS = [
   {
-    i: 0, j: 0, label: 'Projects', color: '#c97c5d',
+    i: 0, j: 0, label: 'Projects', color: '#1f5fd0',
     archiveHref: 'archive.html?stack=projects',
     sub: "Side projects, newest first.",
     cubes: [
@@ -19,7 +19,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 1, j: 0, label: 'Research', color: '#6d83a5',
+    i: 1, j: 0, label: 'Research', color: '#d3262f',
     archiveHref: 'archive.html?stack=research',
     sub: 'Papers from college, mostly combinatorics.',
     cubes: [
@@ -32,7 +32,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 2, j: 0, label: 'Social', color: '#7d8da8',
+    i: 2, j: 0, label: 'Social', color: '#f4f5f6',
     archiveHref: 'archive.html?stack=social',
     sub: 'My other accounts.',
     cubes: [
@@ -43,7 +43,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 3, j: 0, label: 'Life', color: '#87a878',
+    i: 3, j: 0, label: 'Life', color: '#12a150',
     archiveHref: 'archive.html?stack=life',
     sub: 'Jobs and school, newest first.',
     cubes: [
@@ -54,17 +54,17 @@ window.STACKS = [
     ]
   },
   {
-    i: 0, j: 1, label: 'Reading', color: '#b54c4c',
+    i: 0, j: 1, label: 'Reading', color: '#ff7a1a',
     archiveHref: 'reading.html',
     sub: 'Books I have finished. I add reviews when I write them.',
     cubes: [
       { id: 'thinking-in-bets',     title: 'Thinking in Bets',           subtitle: 'Annie Duke',                  body: 'About making decisions when you do not know the outcome.', href: 'book.html?slug=thinking-in-bets',     date: '2026-11' },
-      { id: 'logic-sports-betting', title: 'Logic of Sports Betting',    subtitle: 'Ed Miller & Matthew Davidow', body: 'How sportsbooks set lines. I read it while building SharpLab.', href: 'book.html?slug=logic-sports-betting', date: '2026-01' },
+      { id: 'logic-sports-betting', title: 'Logic of Sports Betting',    subtitle: 'Ed Miller & Matthew Davidow', body: 'How sportsbooks set lines. Background for SharpLab.', href: 'book.html?slug=logic-sports-betting', date: '2026-01' },
       { id: 'pragmatic-programmer', title: 'Pragmatic Programmer',        subtitle: 'Hunt & Thomas',               body: 'Second time reading it.', href: 'book.html?slug=pragmatic-programmer', date: '2025-11' }
     ]
   },
   {
-    i: 1, j: 1, label: 'Writing', color: '#d4a955',
+    i: 1, j: 1, label: 'Writing', color: '#ffd21f',
     archiveHref: 'writing.html',
     sub: 'Blog posts, newest first.',
     cubes: [
@@ -73,7 +73,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 2, j: 1, label: 'Fun', color: '#9b7bb5',
+    i: 2, j: 1, label: 'Fun', color: '#9a5bd6',
     archiveHref: 'archive.html?stack=fun',
     sub: 'Games and hobby projects.',
     cubes: [
