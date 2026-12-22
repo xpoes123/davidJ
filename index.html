@@ -23,19 +23,22 @@
   .intro-text { font-size: 21px; line-height: 1.5; max-width: 30em; }
   .links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 24px 0 0; padding: 0; list-style: none; }
   .links a, .legend a { display: inline-block; padding: 4px 0; }
-  .words h2 { margin-top: 56px; }
-  .words .list li { transition: background 0.15s; }
+  .words h2 { font-size: 17px; margin: 52px 0 10px; }
+  .brief { list-style: none; margin: 0; padding: 0; }
+  .brief li { padding: 5px 0; color: var(--soft); }
+  .brief a { margin-right: 10px; }
+  .now { margin-top: 52px; }
 
   .cubes { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; padding: 28px 0 24px; }
   .cubes svg { flex: 1; min-height: 0; width: 100%; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
   .cubes svg.dragging { cursor: grabbing; }
-  .cube polygon { stroke: #101214; stroke-width: 2; stroke-linejoin: round; }
+  .cube polygon { stroke: #101214; stroke-width: 1.25; stroke-linejoin: round; }
   .cube { cursor: pointer; transition: opacity 0.2s; }
   .cube.off { opacity: 0.18; }
-  .outline polygon { fill: none; stroke: var(--fg); stroke-width: 5; stroke-linejoin: round; pointer-events: none; }
+  .outline polygon { fill: none; stroke: var(--fg); stroke-width: 4; stroke-linejoin: round; pointer-events: none; }
   .caption { min-height: 108px; margin: 12px 0 0; }
   .caption p { margin: 0; color: var(--soft); font-size: 16px; }
-  .legend { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; padding: 12px 0 0; list-style: none; border-top: 1px solid var(--rule); font-size: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; padding: 12px 0 0; list-style: none; font-size: 16px; }
   .legend a { color: var(--fg); text-decoration: none; }
   .legend a:hover { text-decoration: underline; }
   .legend i { display: inline-block; width: 13px; height: 13px; margin-right: 7px; border: 1.5px solid #101214; border-radius: 2px; vertical-align: -1px; }
@@ -68,24 +71,19 @@
         <li><a href="https://github.com/xpoes123">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/xpoes/">LinkedIn</a></li>
         <li><a href="resume.pdf">Résumé</a></li>
-        <li><a href="me.html">Stats</a></li>
       </ul>
     </div>
     <div class="more">
       <h2>Projects</h2>
-      <ul class="list" id="featured"></ul>
-      <p><a href="archive.html?stack=projects">All projects</a></p>
+      <ul class="brief" id="featured"></ul>
       <h2>Writing</h2>
-      <ul class="list" id="posts"></ul>
-      <p><a href="writing.html">All posts</a></p>
-      <h2>Now</h2>
-      <p>I'm in <span id="city">New York</span>. <a href="where.html">Get coffee with me.</a></p>
-      <p id="lastBook"></p>
+      <ul class="brief" id="posts"></ul>
+      <p class="now">I'm in <span id="city">New York</span> right now. <a href="where.html">Get coffee with me.</a></p>
     </div>
   </main>
   <aside class="cubes" aria-label="Everything on this site, as cubes">
     <svg id="cubes" tabindex="0" role="application" aria-label="Stacks of cubes, one per item. Left and right arrows move through them by date. Enter opens one." aria-describedby="caption"></svg>
-    <div class="caption" id="caption" aria-live="polite"><p>Each cube is something I made, wrote or read. Pick one, or drag to turn them.</p></div>
+    <div class="caption" id="caption" aria-live="polite"><p>Each cube is something I made, wrote or read.</p></div>
     <ul class="legend" id="legend"></ul>
   </aside>
 </div>
@@ -94,12 +92,11 @@
 <script src="travel.js"></script>
 <script src="cubes.js"></script>
 <script>
+const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle}</li>`;
 const FEATURED = ['scibowl', 'lebot', 'sharplab'];
 const projects = findStack('Projects').cubes;
-document.getElementById('featured').innerHTML = FEATURED.map(id => entry(projects.find(c => c.id === id))).join('');
-document.getElementById('posts').innerHTML = newestFirst(findStack('Writing').cubes).slice(0, 3).map(entry).join('');
-const book = newestFirst(findStack('Reading').cubes)[0];
-document.getElementById('lastBook').innerHTML = `The last book I finished was <a href="${book.href}">${book.title}</a>.`;
+document.getElementById('featured').innerHTML = FEATURED.map(id => brief(projects.find(c => c.id === id))).join('');
+document.getElementById('posts').innerHTML = newestFirst(findStack('Writing').cubes).slice(0, 3).map(brief).join('');
 loadWhere().then(w => { document.getElementById('city').textContent = w.city; });
 </script>
 </body>
