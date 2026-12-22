@@ -3,8 +3,6 @@
     python3 tools/shots.py            all of them
     python3 tools/shots.py tv scibowl just these
 
-Living Manhattan only runs at home, so its picture is added by hand.
-Look at the results before committing: these are live sites and can show people's names.
 """
 import asyncio, subprocess, sys
 from pathlib import Path
@@ -13,8 +11,6 @@ from playwright.async_api import async_playwright
 OUT = Path(__file__).parent.parent / 'img/projects'
 # id: (url, text to click first, height to keep). Draft Advisor is cut above the list of league members' picks.
 SHOTS = {
-    'nightlynet': ('https://nightlynet.87-99-136-82.sslip.io/#/lines/demo', None, 800),
-    'think-aloud': ('https://think.87-99-136-82.sslip.io/demo/drill', None, 800),
     'tv': ('https://share.djiang.xyz/tv/demo.html', None, 800),
     'fantasy': ('https://fantasy.djiang.xyz/', None, 700),
     'scibowl': ('https://www.scibowl.live/', 'Finished', 800),
