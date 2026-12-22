@@ -114,9 +114,9 @@
   });
 
   // The legend is also the way into each section.
-  legend.innerHTML = stacks.map((s, n) => `<li><a href="${s.archiveHref}" data-n="${n}"><i style="background:${s.color}"></i>${s.label}</a></li>`).join('') + '<li><a href="me.html">Stats</a></li>';
+  legend.innerHTML = stacks.map((s, n) => `<li><a href="${s.archiveHref}" data-n="${n}"><i style="background:${s.color}"></i>${s.label}</a></li>`).join('');
   const light = s => { litStack = s; svg.querySelectorAll('.cube').forEach(g => g.classList.toggle('off', !!s && !s.cubes.some(c => c.id === g.dataset.id))); };
-  legend.querySelectorAll('a[data-n]').forEach(a => {
+  legend.querySelectorAll('a').forEach(a => {
     const s = stacks[a.dataset.n];
     a.addEventListener('pointerenter', () => light(s));
     a.addEventListener('pointerleave', () => light(null));

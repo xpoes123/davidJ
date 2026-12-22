@@ -1,10 +1,8 @@
 // All site content. Every page reads this file, so adding a cube here is enough.
-// Adding content:
-//   - new cube: push into the appropriate stack's `cubes` array (newest first)
-//   - new column: add a new stack object (must keep plane partition rules: heights weakly decreasing in both i and j)
+// To add something, put a cube in the right stack. Order and height don't matter; the layout below sorts itself out.
 window.STACKS = [
   {
-    i: 0, j: 0, label: 'Projects', color: '#1f5fd0',
+    label: 'Projects', color: '#1f5fd0',
     archiveHref: 'archive.html?stack=projects',
     sub: "Side projects, newest first.",
     cubes: [
@@ -19,7 +17,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 1, j: 0, label: 'Research', color: '#d3262f',
+    label: 'Research', color: '#d3262f',
     archiveHref: 'archive.html?stack=research',
     sub: 'Papers from college, mostly combinatorics.',
     cubes: [
@@ -32,7 +30,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 2, j: 0, label: 'Social', color: '#f4f5f6',
+    label: 'Social', color: '#f4f5f6',
     archiveHref: 'archive.html?stack=social',
     sub: 'My other accounts.',
     cubes: [
@@ -43,7 +41,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 3, j: 0, label: 'Life', color: '#12a150',
+    label: 'Life', color: '#12a150',
     archiveHref: 'archive.html?stack=life',
     sub: 'Jobs and school, newest first.',
     cubes: [
@@ -54,7 +52,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 0, j: 1, label: 'Reading', color: '#ff7a1a',
+    label: 'Reading', color: '#ff7a1a',
     archiveHref: 'reading.html',
     sub: 'Books I have finished. I add reviews when I write them.',
     cubes: [
@@ -64,7 +62,7 @@ window.STACKS = [
     ]
   },
   {
-    i: 1, j: 1, label: 'Writing', color: '#ffd21f',
+    label: 'Writing', color: '#ffd21f',
     archiveHref: 'writing.html',
     sub: 'Blog posts, newest first.',
     cubes: [
@@ -73,3 +71,8 @@ window.STACKS = [
     ]
   }
 ];
+
+// Tallest stack goes in the back corner, then along the back row, then the front.
+// Heights then never increase toward the viewer, so it is always a valid plane partition.
+[...window.STACKS].sort((a, b) => b.cubes.length - a.cubes.length)
+  .forEach((s, n) => { s.i = n % 4; s.j = Math.floor(n / 4); });
