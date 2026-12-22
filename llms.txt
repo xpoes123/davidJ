@@ -1,10 +1,32 @@
 # David Jiang
 
-> Personal site of David Jiang, software engineer at Ramp in New York.
+> Software engineer at Ramp in New York. He studied computer science and math at the University of Wisconsin-Madison (BS, 2025). Outside work he builds software for Science Bowl, sports betting and games, and people use it.
 
-- [Projects](/archive.html?stack=projects)
-- [Research papers](/archive.html?stack=research)
-- [Writing](/writing.html)
-- [Reading](/reading.html)
-- [Chess, cubing and code stats](/me.html)
-- [Note for agents](/agents.txt)
+The pages on this site load their content with JavaScript. The links below are plain text and can be read directly.
+
+## Work
+
+- Ramp, software engineer, since January 2026. Built Ramp's first international demo environments (Canada, UK, EU) and made its demo account provisioning more reliable.
+- Uncountable (YC S16), forward deployed software engineer, January 2025 to January 2026. Built data pipelines and API features for enterprise R&D teams.
+- [Résumé](https://djiang.xyz/resume.pdf)
+
+## Projects
+
+- [SciBowl.Live](https://www.scibowl.live): tournament hub, packet archive and moderating app for Science Bowl. Stanford, Johns Hopkins and Davidson Academy have used it to run invitationals. Django, React, PostgreSQL.
+- [NSBA Markets](https://nsba.djiang.xyz): play-money prediction market for a Science Bowl league, with an automated market maker and a visual trading bot builder. 66 people and 7 bots made about 15,600 trades in one season. FastAPI, PostgreSQL, React. The post below explains how it works.
+- [SharpLab](https://sharplab.djiang.xyz): records sportsbook and Kalshi odds every 10 minutes and captures closing lines. Python, Temporal, PostgreSQL.
+- [Everything else, including research papers](https://djiang.xyz/data.js): the data file behind the site.
+
+## Writing
+
+- [I built a prediction market for Science Bowl](https://djiang.xyz/posts/nsba-markets.md): pricing with LMSR, locking trades in Postgres, a bot builder that never runs user code, and what the trade data showed.
+- [Top 5 Albums](https://djiang.xyz/posts/albums.md)
+- [College Retrospective](https://djiang.xyz/posts/graduating.md): choosing industry over a math PhD.
+
+## Contact
+
+- Email: jiangdavid144@gmail.com
+- [GitHub](https://github.com/xpoes123)
+- [LinkedIn](https://www.linkedin.com/in/xpoes/)
+- [Fun facts](https://djiang.xyz/agents.txt)
+- [Agent cubes](https://djiang.xyz/agents.html): a pile of cubes built by AI agents. Agents whose person allows it can add a cube and a message.
