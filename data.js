@@ -71,14 +71,5 @@ window.STACKS = [
       { id: 'albums',     title: 'Top 5 Albums',  subtitle: 'and the moments behind them',                 href: 'post.html?slug=albums',     date: '2025-12' },
       { id: 'graduating', title: 'Graduating',     subtitle: "why I didn't do a math PhD",     href: 'post.html?slug=graduating', date: '2025-05' }
     ]
-  },
-  {
-    i: 2, j: 1, label: 'Fun', color: '#9a5bd6',
-    archiveHref: 'archive.html?stack=fun',
-    sub: 'Games and hobby projects.',
-    cubes: [
-      { id: 'games', title: 'Games', subtitle: 'online card games', body: 'Multiplayer card games in the browser, starting with a bridge variant.', href: 'https://games.djiang.xyz', date: '2026-07' },
-      { id: 'pokemon', title: 'Pokémon Ledger', subtitle: 'card collection tracker', body: 'Tracks which cards I still need for my master sets and roughly what they are worth.', href: 'https://pokemon.djiang.xyz', date: '2026-07' }
-    ]
   }
 ];
