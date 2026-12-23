@@ -72,7 +72,7 @@
     if (current?.cube.id === id) return;
     current = cubes.find(c => c.cube.id === id);
     const { title, href, subtitle, body, date } = current.cube;
-    caption.innerHTML = `<strong>${href ? `<a href="${href}">${title}</a>` : title}</strong> <span class="soft">${current.stack.label}${date ? ', ' + formatDate(date) : ''}</span><p>${body || subtitle || ''}</p>`;
+    caption.innerHTML = `<strong>${href ? `<a href="${href}">${title}</a>` : title}</strong> <span class="soft">${current.stack.label}${date ? ', ' + formatDate(date) : ''}</span>${body || subtitle ? `<p>${body || subtitle}</p>` : ''}`;
     drawOutline();
   }
 

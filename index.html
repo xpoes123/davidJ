@@ -81,22 +81,22 @@
       <ul class="brief" id="featured">
         <!-- shown without JavaScript; data.js replaces it -->
         <li><a href="https://www.scibowl.live">SciBowl.Live</a>runs Science Bowl tournaments</li>
-        <li><a href="https://nsba.djiang.xyz">NSBA Markets</a>prediction market for an academic competition</li>
+        <li><a href="https://nsba.djiang.xyz">NSBA Markets</a>prediction market for a Science Bowl league</li>
         <li><a href="https://sharplab.djiang.xyz">SharpLab</a>sports odds tracker</li>
       </ul>
       <h2>Writing</h2>
       <ul class="brief" id="posts">
         <!-- shown without JavaScript; data.js replaces it -->
-        <li><a href="posts/nsba-markets.md">I built a prediction market for Science Bowl</a>and who made money</li>
-        <li><a href="posts/albums.md">Top 5 Albums</a>and the moments behind them</li>
-        <li><a href="posts/graduating.md">Graduating</a>why I didn't do a math PhD</li>
+        <li><a href="posts/nsba-markets.md">I built a prediction market for Science Bowl</a>Dec 2026</li>
+        <li><a href="posts/albums.md">Top 5 Albums</a>Dec 2025</li>
+        <li><a href="posts/graduating.md">Graduating</a>May 2025</li>
       </ul>
       <p class="now">I'm in <span id="city">New York</span> right now. <a href="where.html">Get coffee with me.</a></p>
     </div>
   </main>
   <aside class="cubes" aria-label="Everything on this site, as cubes">
     <svg id="cubes" tabindex="0" role="application" aria-label="Stacks of cubes, one per item. Left and right arrows move through them by date. Enter opens one." aria-describedby="caption"></svg>
-    <div class="caption" id="caption" aria-live="polite"><p>Each cube is something I made, wrote or read. Pick one to see what it is.</p></div>
+    <div class="caption" id="caption" aria-live="polite"><p>Click a cube to see what it is.</p></div>
     <ul class="legend" id="legend"></ul>
   </aside>
 </div>
@@ -105,7 +105,7 @@
 <script src="travel.js"></script>
 <script src="cubes.js"></script>
 <script>
-const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle}</li>`;
+const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle || formatDate(c.date)}</li>`;
 const FEATURED = ['scibowl', 'nsba', 'sharplab'];
 const projects = findStack('Projects').cubes;
 document.getElementById('featured').innerHTML = FEATURED.map(id => brief(projects.find(c => c.id === id))).join('');
