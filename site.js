@@ -14,7 +14,7 @@ function newestFirst(cubes) {
 function entry(c) {
   const title = c.href ? `<a class="title" href="${c.href}">${c.title}</a>` : `<span class="title">${c.title}</span>`;
   return `<li data-cube="${c.id}"><div class="row">${title}${c.date ? `<time datetime="${c.date}">${formatDate(c.date)}</time>` : ''}</div>`
-    + `<p>${c.body || c.subtitle || ''}</p>${c.img ? `<img src="img/projects/${c.img}.webp" alt="Screenshot of ${c.title}" loading="lazy">` : ''}</li>`;
+    + `${c.body || c.subtitle ? `<p>${c.body || c.subtitle}</p>` : ''}${c.img ? `<img src="img/projects/${c.img}.webp" alt="Screenshot of ${c.title}" loading="lazy">` : ''}</li>`;
 }
 
 function mountSubscribe(el, source) {

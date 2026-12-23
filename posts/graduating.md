@@ -4,39 +4,29 @@
 
 ## High School vs. College
 
-College is an investment. Unlike high school, where attendance is compulsory, college asks you to stake both your time and your money on an uncertain future. People spend hundreds of thousands of dollars chasing a degree, and yet at 18 we’re expected to pick our path.
+College is unlike high school in the sense that college should be viewed as an investment into your future. In high school we're state mandated to attend. This should be obvious given the hundreds of thousands of dollars people spend on college, but it wasn't something I realized until this year.
 
-In reality, most of us experiment first. I declared chemistry, then switched into software engineering, flirted with quant, then shifted to pure math. That trial and error costs time and money, but it’s how you figure out what fits. For me that was math, until I hit the roadblocks below.
-
----
+I declared chemistry, then switched into software engineering, thought about quant for a bit, and then ended up in pure math. All of that switching cost time and money, but it's how I figured out what I liked.
 
 ## Skipping Out on Math
 
-A year ago, I was convinced academia was my path. I’d always liked math and, more importantly, envisioned eventually earning a PhD. The driving force was my love of learning: math is a boundless subject that deepens the more you explore. Yet I don’t regret abandoning that path.
+A year ago I was sure that I wanted to go into academia. I had always liked math and more importantly I had always envisioned myself getting a PhD. This mostly came from my love of learning. Math is a limitless subject that gets more interesting the deeper you go. Even so, I don't regret having quit that career path.
 
-> “Everything is viewed through rose-tinted glasses when you don’t know the other perspective.”
-
-Even if I’d tried to climb that mountain, success was never guaranteed. Below are the main reasons I ultimately quit:
+Everything is viewed in rose tinted glasses when you don't know the other perspective. I did enjoy research, but even if I had gone for it, it was never guaranteed that I would have succeeded. These are the main reasons I quit:
 
 ### 1. People Are Too Smart
 
-Every mathematician hits a roadblock at some point. For some it’s Algebra I; for many it’s Calculus; for me it was Abstract Algebra 2 (Math 542 at UW–Madison). This class was taught by Paul Apisa, a notorious professor at UW known for being a great lecturer, but gave out impossibly difficult homeworks and exams. People often ask what the point of taking such a class is. It just sounds like being a masochist, but like what my roommate always says, enjoying math is masochistic in and of itself. Classes like these are ideal for becoming a research mathematician. The homeworks were sort of expositions into adjacent topics that applied the basic concepts you learned in class. Essentially an abridged version of how you might've discovered the underlying math yourself.
+People progress through math differently, but everyone hits a road block at some point. For some people this might be Algebra I, and for a lot of people this is Calculus. For me, this was Abstract Algebra 2, or Math 542 at UW-Madison. This class was taught by Paul Apisa, a notorious professor at UW known for being a great lecturer, but gave out impossibly difficult homeworks and exams. People often ask what the point of taking such a class is. It just sounds like being a masochist, but like what my roommate always says, enjoying math is masochistic in and of itself. Classes like these are ideal for becoming a research mathematician. The homeworks were sort of expositions into adjacent topics that applied the basic concepts you learned in class. Essentially an abridged version of how you might've discovered the underlying math yourself.
 
-I caught COVID in week 4, right as we were covering _tensor products_. Missing that week left me completely lost. I spent countless hours:
+I got COVID during week 4, which was when we were covering _tensor products_. Missing an entire week was not ideal, and when I came back I realized I had no clue what was going on in class anymore.
 
-1. Reading the textbook
-2. Reviewing notes
-3. Watching online lectures
+I spent countless hours reading the textbook, reviewing notes, and watching online lectures, but none of it stuck. The class and my other classes kept going and left me in the dust. The first midterm comes around and I scored below the first quartile. This was the worst I've done on an exam relative to the class. I had known that I did poorly, just because in math it's so easy to tell how well you understand the content. But when grades came out while I was at a Halloween party, I was still heartbroken.
 
-…and still fell behind. Not only did none of it stick, the class, and my other classes continued to progress leaving me in the dust. The first midterm comes around and I scored below the first quartile. This was the worst I've done on an exam relative to the class. I already knew I'd done poorly, since in math it's easy to tell how well you understand the material. Still, when grades came out during a Halloween party, I was heartbroken.
-
-A common trope in undergrad is that one class doesn't matter and everyone struggles. I strongly disagree. How could I tell myself I'd be a mathematician if I was struggling this much in an undergrad class at a mid-tier university? Sure, the class was hard and I had setbacks, but it was eye-opening: I could no longer coast to good grades. I did lock in and score above average on the final, but I still took it as a bad sign for my math aptitude.
-
----
+It's such a common trope in undergrad that one class doesn't matter and everyone struggles. I strongly disagree with this. How can I tell myself I can be a mathematician if I was struggling so much in an undergrad class at a mid tier university? Sure, the class was difficult and I had setbacks, but I could no longer coast my way to good grades. I did end up locking in and scored above average on the final, but I still realized that this was a bad sign for my math aptitude.
 
 ### 2. Research Bureaucracy
 
-My junior year summer I did an REU at UW-Madison on _Latent Network Learning_. In an abstract sense we were decomposing certain networks into their building blocks and reconstructing other networks. The project was interesting. The problem was how poorly the program was run. My previous REU at Indiana University was wonderful: well run, and we were treated well. That turned out not to be the norm.
+My junior year summer I did an REU at UW-Madison on _Latent Network Learning_. In an abstract sense we were decomposing certain networks into their building blocks and reconstructing other networks. The project was interesting, but the program was run very poorly. My previous research experience at Indiana University was wonderful. Everything was run very well and we were treated very well. This was not the norm.
 
 Research internships aren't meant to be considered a j\*b. After all, the money you make isn't even taxed since it's considered a stipend. But at the same time, many of these programs stipulate that you are not allowed to work a job concurrently. The program paid around $4,000 over 10 weeks, which is reasonable to live off of as a college student. However, what ended up happening was we never got paid.
 
@@ -48,12 +38,12 @@ This whole experience left a very sour taste in my mouth. The pay was already no
 
 If the university cared this little about paying for research, why should I provide such a service to the university? Even beyond just the disrespect, I don't want to have to grovel at the feet of HR just to get my tiny stipend. My work should be paid for adequately and timely. Am I being a brat? I don't think so, I think these are just terms that should be agreed upon.
 
----
-
 ## Final Thoughts
 
-When I asked professors whether to pursue academia, many actively dissuaded me. I left early and can’t speak to the later years, but here’s my take on a math PhD financially, and the biggest reason I quit. A PhD pays around $35K a year for 40+ hours a week, with no retirement benefits and shaky job prospects. Over five years that’s roughly $175K, versus around $600K in software engineering, which also comes with a 401(k) match, HSA, Roth IRA, and stronger credit. A PhD isn’t inherently bad, but in my case it contradicted the idea that college is an investment in my future.
+When I asked professors whether I should pursue academia, many of them actively dissuaded me. I obviously jumped ship very early on, so I can't speak to what the later years are really like. My understanding is also mostly about math and not PhDs in general.
 
----
+The biggest reason I quit is money. You get paid around 35k a year while working more than 40 hours a week. You get no retirement benefits and no guaranteed job prospects. A program takes 5 years to complete, so you make around 175k total. In a software engineering job you'd make around 600k in those same 5 years, plus a 401k match, an HSA, a Roth IRA, and more money to help build credit.
+
+I'm not saying that getting a PhD is a bad choice. But for me it went against the idea that college is an investment into my future.
 
 _Thanks for reading!_
