@@ -20,7 +20,7 @@ The pages on this site load their content with JavaScript. The links below are p
 ## Writing
 
 - [I built a prediction market for Science Bowl](https://djiang.xyz/posts/nsba-markets.md): pricing with LMSR, locking trades in Postgres, a bot builder that never runs user code, and what the trade data showed.
-- [Top 5 Albums](https://djiang.xyz/posts/albums.md)
+- [Top 5 Influential Albums](https://djiang.xyz/posts/albums.md)
 - [College Retrospective](https://djiang.xyz/posts/graduating.md): choosing industry over a math PhD.
 
 ## Contact

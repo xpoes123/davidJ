@@ -7,7 +7,7 @@ window.STACKS = [
     sub: "Side projects, newest first.",
     cubes: [
       { id: 'tv', title: 'TV OS', subtitle: 'phones as controllers for my TV', body: 'Turns the TV in my living room into a game console. You scan a QR code and your phone becomes the remote and the controller. There is a demo you can play in the browser.', href: 'https://share.djiang.xyz/tv/demo.html', img: 'tv', date: '2026-10' },
-      { id: 'fantasy', title: 'Draft Advisor', subtitle: 'fantasy football draft assistant', body: 'Recommends my next pick during a live Sleeper draft. It simulates the rest of the draft and picks for expected head-to-head wins.', href: 'https://github.com/xpoes123/fantasy-football', img: 'fantasy', date: '2026-08' },
+      { id: 'fantasy', title: 'Draft Advisor', subtitle: 'simulates your fantasy draft to find the best pick', body: 'Recommends my next pick during a live Sleeper draft. It simulates the rest of the draft and picks for expected head-to-head wins.', href: 'https://github.com/xpoes123/fantasy-football', img: 'fantasy', date: '2026-08' },
       { id: 'lebot', title: 'LeBot', subtitle: 'a bot that plays Science Bowl', body: 'Predicts the answer to a Science Bowl question while it is still being read, then buzzes early.', href: 'https://github.com/xpoes123/LeBot', date: '2026-07' },
       { id: 'nsba', title: 'NSBA Markets', subtitle: 'prediction market for a Science Bowl league', body: 'Play-money prediction market for a Science Bowl league. 66 people and 7 bots made about 15,600 trades on it.', href: 'https://nsba.djiang.xyz', date: '2026-06' },
       { id: 'scibowl', title: 'SciBowl.Live', subtitle: 'runs Science Bowl tournaments', body: 'Tournament hub, packet archive and moderating app for Science Bowl. Stanford, Johns Hopkins and Davidson Academy have used it to run invitationals.', href: 'https://scibowl.live', img: 'scibowl', date: '2026-06' },
@@ -64,9 +64,9 @@ window.STACKS = [
     archiveHref: 'writing.html',
     sub: 'Blog posts, newest first.',
     cubes: [
-      { id: 'nsba-markets', title: 'I built a prediction market for Science Bowl', href: 'post.html?slug=nsba-markets', date: '2026-12' },
-      { id: 'albums',     title: 'Top 5 Albums',  href: 'post.html?slug=albums',     date: '2025-12' },
-      { id: 'graduating', title: 'Graduating',     href: 'post.html?slug=graduating', date: '2025-05' }
+      { id: 'nsba-markets', title: 'I built a prediction market for Science Bowl', href: 'posts/nsba-markets.html', date: '2026-12' },
+      { id: 'albums',     title: 'Top 5 Influential Albums', href: 'posts/albums.html', date: '2025-12' },
+      { id: 'graduating', title: 'College Retrospective', href: 'posts/graduating.html', date: '2025-05' }
     ]
   }
 ];
