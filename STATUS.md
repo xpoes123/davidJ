@@ -3,7 +3,7 @@
 - Live since 2026-12-22: new homepage, project screenshots (`tools/shots.py`), LaTeX in posts, NSBA Markets post.
 
 ## Next
-0. New posts must also be added to `llms.txt`, `sitemap.xml` and the no-JavaScript list in `index.html` (by hand for now).
+0. New posts need `python3 tools/build_posts.py` (page, preview image, sitemap), and must also be added to `llms.txt` and the no-JavaScript list in `index.html` (by hand for now).
 1. Case study pages for SciBowl.Live, LeBot and SharpLab.
 2. New blog posts and book reviews (David writes these).
 3. Topic subscriptions (plan on branch `topic-subscriptions`).
