@@ -38,16 +38,19 @@
       <label><input type="radio" name="mode" value="virtual"> Video call</label>
     </div>
     <label class="field" id="whereField">Where<select name="where" id="where"></select></label>
+    <p class="soft" id="visitNote" role="status" hidden></p>
     <label class="field">Your name<input type="text" name="name" required autocomplete="name"></label>
     <label class="field">Your email<input type="email" name="email" required autocomplete="email"></label>
     <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
-    <label class="field">When works for you<input type="text" name="when"></label>
+    <label class="field" id="whenField">When works for you<input type="text" name="when" id="when"></label>
     <label class="field">What you want to talk about (optional)<textarea name="note" rows="3"></textarea></label>
     <button type="submit">Send</button>
     <p class="soft" id="coffeeMsg" role="status">This messages my phone. I'll reply by email.</p>
   </form>
 </main>
 <script>
+// Cities I visit but don't live in. Without a trip booked, a request there means "tell me when you're coming".
+const VISITS = ['Chicago', 'San Francisco'];
 const $ = id => document.getElementById(id);
 const fmt = d => new Date(d + 'T12:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 const range = t => !t.to || t.from === t.to ? fmt(t.from) : fmt(t.from) + ' to ' + fmt(t.to);
@@ -63,14 +66,25 @@ loadWhere().then(w => {
   else $('trips').innerHTML = '<li class="soft">No trips planned.</li>';
 
   // In-person options: wherever I am now, plus everywhere I'm headed.
-  [...new Set([w.city, HOME, ...w.upcoming.map(t => t.city)])].forEach(c => $('where').append(new Option(c, c)));
+  const booked = [...new Set([w.city, HOME, ...w.upcoming.map(t => t.city)])];
+  booked.forEach(c => $('where').append(new Option(c, c)));
+  VISITS.filter(v => !booked.some(c => c.startsWith(v))).forEach(v => $('where').append(new Option(`${v} (next time I'm there)`, `${v}, next visit`)));
 });
 
 const form = $('coffeeForm');
-form.addEventListener('change', () => { $('whereField').hidden = form.mode.value === 'virtual'; });
+// The city if they picked one with no trip booked, otherwise ''.
+const visitCity = () => form.mode.value !== 'virtual' && $('where').value.endsWith(', next visit') ? $('where').value.replace(', next visit', '') : '';
+form.addEventListener('change', () => {
+  const city = visitCity();
+  $('whereField').hidden = form.mode.value === 'virtual';
+  $('whenField').hidden = $('when').disabled = !!city;
+  $('visitNote').hidden = !city;
+  $('visitNote').textContent = city ? `I don't have a ${city} trip planned right now. Send this and I'll email you when I'm going.` : '';
+});
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(form));
+  const city = visitCity();
   form.querySelector('button').disabled = true;
   let d = {};
   try {
@@ -80,13 +94,13 @@ form.addEventListener('submit', async e => {
     d = await r.json();
   } catch (_) {}
   form.querySelector('button').disabled = false;
-  if (d.msg) $('coffeeMsg').textContent = d.msg;
+  if (d.msg) $('coffeeMsg').textContent = d.ok && city ? `Sent! I'll email you when I'm going to ${city}.` : d.msg;
   if (d.ok) { form.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = true); return; }
   if (d.invalid) return;
   // Server or Discord ping failed: hand off to the visitor's email app instead.
   const virtual = f.mode === 'virtual';
   const subject = `Coffee? (${virtual ? 'virtual' : 'in person, ' + f.where})`;
-  const body = `Hi David,\n\nI'd love to grab a ${virtual ? 'virtual coffee' : 'coffee in ' + f.where}.\n`
+  const body = `Hi David,\n\nI'd love to grab a ${virtual ? 'virtual coffee' : city ? `coffee next time you're in ${city}. Let me know when you're going` : 'coffee in ' + f.where}.\n`
     + (f.when ? `When works for me: ${f.when}\n` : '')
     + (f.note ? `\n${f.note}\n` : '')
     + `\n${f.name}`;
