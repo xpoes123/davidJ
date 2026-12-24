@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>David Jiang | Software Engineer at Ramp, New York</title>
 <link rel="canonical" href="https://djiang.xyz/">
-<meta name="description" content="Software engineer at Ramp in New York. I build things for Science Bowl, sports betting and games.">
+<meta name="description" content="Software engineer at Ramp in New York. I build things for Science Bowl, prediction markets, and games.">
 <meta property="og:title" content="David Jiang">
-<meta property="og:description" content="Software engineer at Ramp in New York. I build things for Science Bowl, sports betting and games.">
+<meta property="og:description" content="Software engineer at Ramp in New York. I build things for Science Bowl, prediction markets, and games.">
 <meta property="og:image" content="https://djiang.xyz/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -69,7 +69,7 @@
   <main class="words">
     <div class="top">
       <h1>David Jiang</h1>
-      <p class="intro-text">I'm a software engineer at <a href="https://ramp.com">Ramp</a> in New York. I studied math and computer science at UW–Madison. Outside work I build things for Science Bowl, sports betting and games.</p>
+      <p class="intro-text">I'm a software engineer at <a href="https://ramp.com">Ramp</a> in New York. I studied math and computer science at UW–Madison. Outside work I build things for Science Bowl, prediction markets, and games.</p>
       <ul class="links">
         <li><a href="mailto:jiangdavid144@gmail.com">Email</a></li>
         <li><a href="https://github.com/xpoes123">GitHub</a></li>
@@ -84,7 +84,7 @@
         <!-- shown without JavaScript; data.js replaces it -->
         <li><a href="https://www.scibowl.live">SciBowl.Live</a>runs Science Bowl tournaments</li>
         <li><a href="https://nsba.djiang.xyz">NSBA Markets</a>prediction market for a Science Bowl league</li>
-        <li><a href="https://sharplab.djiang.xyz">SharpLab</a>sports odds tracker</li>
+        <li><a href="https://github.com/xpoes123/fantasy-football">Draft Advisor</a>fantasy football draft assistant</li>
       </ul>
       <h2>Writing</h2>
       <ul class="brief" id="posts">
@@ -108,7 +108,7 @@
 <script src="cubes.js"></script>
 <script>
 const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle || formatDate(c.date)}</li>`;
-const FEATURED = ['scibowl', 'nsba', 'sharplab'];
+const FEATURED = ['scibowl', 'nsba', 'fantasy'];
 const projects = findStack('Projects').cubes;
 document.getElementById('featured').innerHTML = FEATURED.map(id => brief(projects.find(c => c.id === id))).join('');
 document.getElementById('posts').innerHTML = newestFirst(findStack('Writing').cubes).slice(0, 3).map(brief).join('');

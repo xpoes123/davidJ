@@ -1,6 +1,6 @@
 # David Jiang
 
-> Software engineer at Ramp in New York. He studied computer science and math at the University of Wisconsin-Madison (BS, 2025). Outside work he builds software for Science Bowl, sports betting and games.
+> Software engineer at Ramp in New York. He studied computer science and math at the University of Wisconsin-Madison (BS, 2025). Outside work he builds software for Science Bowl, prediction markets, and games.
 
 The pages on this site load their content with JavaScript. The links below are plain text and can be read directly.
 
