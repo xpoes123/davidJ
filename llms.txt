@@ -14,6 +14,7 @@ The pages on this site load their content with JavaScript. The links below are p
 
 - [SciBowl.Live](https://www.scibowl.live): tournament hub, packet archive and moderating app for Science Bowl. Stanford, Johns Hopkins and Davidson Academy have used it to run invitationals. Django, React, PostgreSQL.
 - [NSBA Markets](https://nsba.djiang.xyz): play-money prediction market for a Science Bowl league, with an automated market maker and a visual trading bot builder. 66 people and 7 bots made about 15,600 trades in one season. FastAPI, PostgreSQL, React. The post below explains how it works.
+- [LeBot](https://lebot.djiang.xyz): a bot that plays Science Bowl. Listens to the reader, guesses the answer mid-question and buzzes early; the site replays it playing a real final. Python.
 - [Mixed Games](https://poker.djiang.xyz): online poker table for home games, played with play chips. Deals 28 games in mixes the host builds, with bots to play against. Python.
 - [SharpLab](https://sharplab.djiang.xyz): records sportsbook and Kalshi odds every 10 minutes and captures closing lines. Python, Temporal, PostgreSQL.
 - [Everything else, including research papers](https://djiang.xyz/data.js): the data file behind the site.
