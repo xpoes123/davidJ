@@ -43,7 +43,7 @@ window.STACKS = [
     archiveHref: 'archive.html?stack=life',
     sub: 'Jobs and school, newest first.',
     cubes: [
-      { id: 'ramp', title: 'Ramp', subtitle: 'software engineer, 2026 to now', body: 'I build demo environments and the tooling behind them.', href: 'https://ramp.com', date: '2026-01' },
+      { id: 'ramp', title: 'Ramp', subtitle: 'software engineer, 2026 to now', body: 'I build AI agents for the sales team. I started on demo environments.', href: 'https://ramp.com', date: '2026-01' },
       { id: 'uncountable', title: 'Uncountable', subtitle: 'forward deployed software engineer, 2025 to 2026', body: 'Built API integrations and data pipelines for R&D teams at materials companies.', href: 'https://uncountable.com', date: '2025-01' },
       { id: 'uw', title: 'UW–Madison', subtitle: 'BS in computer science and math, 2021 to 2025', date: '2025-05' },
       { id: 'indiana-reu', title: 'Indiana REU', subtitle: 'summer research program, 2023', body: 'Combinatorics research.', date: '2023-06' }
