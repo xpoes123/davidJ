@@ -76,7 +76,7 @@
     drawOutline();
   }
 
-  // Hover previews a cube. Clicking pins it, so you can reach the link; clicking empty space unpins.
+  // Hover previews a cube. Clicking opens it, or pins it if it has no link; clicking empty space unpins.
   svg.addEventListener('pointerover', e => {
     const g = e.target.closest('.cube');
     if (g && !pinned && !drag && e.pointerType === 'mouse') select(g.dataset.id);
@@ -85,12 +85,15 @@
     if (justDragged) return;
     const g = e.target.closest('.cube');
     if (!g) { pinned = false; return; }
+    // A mouse has already previewed the cube by hovering, so its click opens it. A finger has not: first tap shows it, second opens it.
+    const seen = current?.cube.id === g.dataset.id && (touch ? pinned : true);
     select(g.dataset.id, true);
     window.track?.('cube_click', { cube: current.cube.id, stack: current.stack.label });
+    if (seen && current.cube.href) location.href = current.cube.href;
   });
 
-  let drag = null, justDragged = false;
-  svg.addEventListener('pointerdown', e => { drag = { x: e.clientX, theta, moved: false }; justDragged = false; });
+  let drag = null, justDragged = false, touch = false;
+  svg.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; drag = { x: e.clientX, theta, moved: false }; justDragged = false; });
   svg.addEventListener('pointermove', e => {
     if (!drag) return;
     const dx = e.clientX - drag.x;
