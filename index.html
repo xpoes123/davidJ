@@ -84,7 +84,6 @@
         <!-- shown without JavaScript; data.js replaces it -->
         <li><a href="https://www.scibowl.live">SciBowl.Live</a>runs Science Bowl tournaments</li>
         <li><a href="https://nsba.djiang.xyz">NSBA Markets</a>prediction market for a Science Bowl league</li>
-        <li><a href="https://github.com/xpoes123/fantasy-football">Draft Advisor</a>simulates your fantasy draft to find the best pick</li>
       </ul>
       <h2>Writing</h2>
       <ul class="brief" id="posts">
@@ -108,7 +107,7 @@
 <script src="cubes.js"></script>
 <script>
 const brief = c => `<li data-cube="${c.id}"><a href="${c.href}">${c.title}</a>${c.subtitle || formatDate(c.date)}</li>`;
-const FEATURED = ['scibowl', 'nsba', 'fantasy'];
+const FEATURED = ['scibowl', 'nsba'];
 const projects = findStack('Projects').cubes;
 document.getElementById('featured').innerHTML = FEATURED.map(id => brief(projects.find(c => c.id === id))).join('');
 document.getElementById('posts').innerHTML = newestFirst(findStack('Writing').cubes).slice(0, 3).map(brief).join('');
