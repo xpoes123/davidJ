@@ -18,12 +18,9 @@ window.STACKS = [
     archiveHref: 'archive.html?stack=research',
     sub: 'Papers from college, mostly combinatorics.',
     cubes: [
-      { id: 'latent', title: 'Latent', subtitle: 'network regression, 2024 REU', href: 'papers/latent.pdf', date: '2024-08' },
-      { id: 'orgi', title: 'Origami', subtitle: 'flat-foldability', href: 'papers/orgi.pdf', date: '2023-12' },
-      { id: 'poker', title: 'Poker', subtitle: 'combinatorics, Indiana REU', href: 'papers/poker.pdf', date: '2023-08' },
-      { id: 'pp', title: 'Plane Partitions', subtitle: 'asymptotics and bijections', href: 'papers/plane_partition.pdf', date: '2023-05' },
-      { id: 'tiling-ferrers', title: 'Tiling Ferrers Diagrams', subtitle: 'exposition, arXiv 2312.06698', body: 'Works out exactly when a Ferrers diagram can be tiled with dominoes.', href: 'https://arxiv.org/abs/2312.06698', date: '2023-04' },
-      { id: 'chaos', title: 'Chaos Game', subtitle: 'dynamical systems', href: 'papers/chaos.pdf', date: '2023-03' }
+      { id: 'pp', title: 'Reverse Plane Partitions', subtitle: 'colored vertex models', body: 'Counts pairs of interacting reverse plane partitions by matching them to a Yang-Baxter integrable vertex model.', href: 'papers/plane_partition.pdf', date: '2024-12' },
+      { id: 'tiling-ferrers', title: 'Tiling Ferrers Diagrams', subtitle: 'exposition, arXiv 2312.06698', body: 'Works out exactly when a Ferrers diagram can be tiled with dominoes.', href: 'https://arxiv.org/abs/2312.06698', date: '2023-12' },
+      { id: 'poker', title: 'Coalitions in Guts Poker', subtitle: 'game theory, Indiana REU', body: 'What changes when players teaming up against you can or cannot talk to each other, worked out for Guts poker.', href: 'papers/poker.pdf', date: '2023-08' }
     ]
   },
   {
