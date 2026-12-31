@@ -6,7 +6,7 @@ The pages on this site load their content with JavaScript. The links below are p
 
 ## Work
 
-- Ramp, software engineer, since January 2026. Built Ramp's first international demo environments (Canada, UK, EU) and made its demo account provisioning more reliable.
+- Ramp, software engineer, since January 2026. Builds AI agents for the sales team. Earlier built Ramp's first international demo environments (Canada, UK, EU) and made its demo account provisioning more reliable.
 - Uncountable (YC S16), forward deployed software engineer, January 2025 to January 2026. Built data pipelines and API features for enterprise R&D teams.
 - [Résumé](https://djiang.xyz/resume.pdf)
 
