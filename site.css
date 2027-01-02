@@ -11,7 +11,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
-  font: 400 17px/1.55 'Schibsted Grotesk', system-ui, sans-serif;
+  font: 400 17px/1.55 'Libre Franklin', system-ui, sans-serif;
 }
 a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
